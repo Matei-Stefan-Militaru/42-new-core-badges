@@ -152,6 +152,18 @@ def i_python_module(n):
     return _icon
 
 
+def i_python_modules():
+    s = (f'<text x="100" y="74" text-anchor="middle" font-family="{MONO}" '
+         f'font-weight="bold" font-size="16" fill="#fff" opacity=".85">&gt;&gt;&gt;</text>'
+         f'<text x="100" y="108" text-anchor="middle" font-family="{FONT}" '
+         f'font-weight="bold" font-size="30" fill="url(#g)">00–10</text>')
+    # barra de progreso con los 11 módulos
+    for i in range(11):
+        x = 58 + i * 7.8
+        s += f'<rect x="{x:.1f}" y="117" width="5.6" height="9" rx="1.5" fill="url(#g)"/>'
+    return s
+
+
 def i_codexion():
     s = ""
     for i, y in enumerate((70, 112)):
@@ -230,6 +242,7 @@ PROJECTS = [
     ("call-me-maybe", "CALL ME MAYBE", i_call_me_maybe),
     ("netpractice", "NETPRACTICE", i_netpractice),
     ("pac-man", "PAC-MAN", i_pac_man),
+    ("python-modules", "PYTHON MODULES", i_python_modules),
 ] + [(f"python-{n:02d}", f"PYTHON {n:02d}", i_python_module(n)) for n in range(11)]
 
 

@@ -72,6 +72,7 @@ Nombres de archivo: `badges/<proyecto>.svg` (normal) y `badges/<proyecto>_bonus.
 
 | Proyecto | Normal | Con bonus |
 |---|:---:|:---:|
+| `python-modules` *(00–10 en una)* | <img src="badges/python-modules.svg" height="90"/> | <img src="badges/python-modules_bonus.svg" height="90"/> |
 | `python-00` | <img src="badges/python-00.svg" height="90"/> | <img src="badges/python-00_bonus.svg" height="90"/> |
 | `python-01` | <img src="badges/python-01.svg" height="90"/> | <img src="badges/python-01_bonus.svg" height="90"/> |
 | `python-02` | <img src="badges/python-02.svg" height="90"/> | <img src="badges/python-02_bonus.svg" height="90"/> |
